@@ -8,7 +8,7 @@ public class HocPhiTests
 {
     // Kết quả mong đợi tính tay theo R06: tín chỉ × 500.000 [× 1,2 nếu thực hành] rồi áp diện.
     [TestCase(1, false, 'N', 500_000, TestName = "HP01_1TC_khongTH_dienN")]
-    [TestCase(3, false, 'N', 1_400_000, TestName = "HP02_3TC_khongTH_dienN")]
+    [TestCase(3, false, 'N', 1_500_000, TestName = "HP02_3TC_khongTH_dienN")]
     [TestCase(3, true, 'N', 1_800_000, TestName = "HP03_3TC_coTH_dienN")]
     [TestCase(3, false, 'A', 0, TestName = "HP04_3TC_dienA_mienHoc")]
     [TestCase(3, true, 'A', 0, TestName = "HP05_3TC_coTH_dienA")]
